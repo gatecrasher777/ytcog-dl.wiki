@@ -1,6 +1,6 @@
 ## Playlist
 
-## Information Options
+#### Information Options
 
     --filename      -f string - supply a filename without path or extension - you can use the placeholders in your filename string,  
                        such as:
@@ -22,7 +22,7 @@
                         * none                  - save nothing
 
 
-## Result Options
+#### Result Options
 
     --filename      -f string - supply a filename without path or extension - you can use the placeholders in your filename    
                        string, such as:
@@ -45,7 +45,7 @@
                         * raw                   - save raw yt generated json files only
                         * none                  - save nothing               
 
-## Download Options
+#### Download Options
 
     --audioFormat   -A number - specific audio stream number to download - default: -1 (use preference algorithm and fallback   
                        streams)
