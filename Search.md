@@ -72,10 +72,12 @@
     --audioQuality  -a highest|medium|lowest|none - audio quality preference - none for video only - default: medium
         
     --container     -C any|mp4|webm|mkv - provide your container preference - default: any
-        * any                   - no preference between mp4 (h264 with aac) or webm (vp9 with opus) (default)
-        * mp4                   - prefers mp4 codecs to webm codecs when quality is equal
-        * webm                  - prefers webm codecs to mp4 codecs when quality is equal 
-        * mkv                   - no preference and can additionally allow mixed formats (vp9 with aac) or (mp4 with opus). 
+                        * any                   - no preference between mp4 (h264 with aac) or webm
+                                                  (vp9 with opus) (default)
+                        * mp4                   - prefers mp4 codecs to webm codecs when quality is equal
+                        * webm                  - prefers webm codecs to mp4 codecs when quality is equal 
+                        * mkv                   - no preference and can additionally allow mixed formats 
+                                                  (vp9 with aac) or (mp4 with opus). 
     
     --cookie        -c string - provide a logged-in YouTube cookie string - default: ""
  
