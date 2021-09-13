@@ -15,4 +15,8 @@ This wiki provides detailed options for each of the following actions:
 [Search Results](https://github.com/gatecrasher777/ytcog-dl/wiki/Search#result-options)  
 [Search Download](https://github.com/gatecrasher777/ytcog-dl/wiki/Search#download-options)  
 
-
+This wiki also provides usage examples:
+[Video Examples](https://github.com/gatecrasher777/ytcog-dl/wiki/Video#examples)  
+[Channel Examples](https://github.com/gatecrasher777/ytcog-dl/wiki/Channel#examples)  
+[Playlist Examples](https://github.com/gatecrasher777/ytcog-dl/wiki/Playlist#examples)  
+[Search Examples](https://github.com/gatecrasher777/ytcog-dl/wiki/Search#examples)  
