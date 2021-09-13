@@ -12,11 +12,11 @@
                         * ${...}                - you can use any other video/channel/search info properties
                        The default filename is "${author}_${id}_${datetime}_channel"
                        
-    --path          -p "path/to/download/folder" - defaults to the current directory  
+    --path          -p string - channel data path - defaults to the current directory  
     
     --save          -S all|info|raw|none - data save options 
-                        * all                   - save ytcog generated info/results and raw yt generated json files
-                        * info                  - save ytcog generated info/results only
+                        * all                   - save ytcog and raw yt generated json files
+                        * info                  - save ytcog generated json files only
                         * raw                   - save raw yt generated json files only
                         * none                  - save nothing
 
@@ -34,9 +34,16 @@
                        The default filename is "${author}_${id}_${datetime}_${order}_channel"
 
     --items         -I videos|playlists|channels|search - what items to fetch - default: videos
+                        * videos                 - returns videos only
+                        * playlists              - returns channel playlists only
+                        * channels               - returns channels related to this channel
+                        * search                 - returns videos that match the search query
 
-    --order         -o new|old|views|updated - order of results - default: new 
-    
+    --order         -o new|old|views - order of results - default: new 
+                        * new                    - newest to oldest
+                        * old                    - oldest to newest
+                        * views                  - most to least number of views
+
     --path          -p string - defaults to the current directory  
 
     --query         -q string - provide a search term - default: "video" (applies only to items:search)
@@ -45,11 +52,11 @@
     
     --repeat        -R number - number of seconds between repeated requests. (Ctrl-C required to end the session)
     
-    --save          -S yes|no|only - save info/results/data options 
-                       * all                   - save ytcog generated info/results and raw yt generated json files
-                       * info                  - save ytcog generated info/results only
-                       * raw                   - save raw yt generated json files only
-                       * none                  - save nothing
+    --save          -S all|info|raw|none - data save options 
+                        * all                   - save ytcog and raw yt generated json files
+                        * info                  - save ytcog generated json files only
+                        * raw                   - save raw yt generated json files only
+                        * none                  - save nothing
                        
 
 #### Download Options
@@ -93,7 +100,9 @@
                         * ${...}                - you can use any other video/channel/search info properties
                        The default filename is "${author}_${datetime}_${title}_${id}_${videoQuality}_${videoCodec}_${audioCodec}"
     
-    --items         -I videos|search - which items to fetch - default: videos - NB: playlists or channels will fail.
+    --items         -I videos|search - what items to fetch - default: videos
+                        * videos                 - returns videos only
+                        * search                 - returns videos that match the search query
 
     --limit         -L number [number] - limit concurrent downloads (default 1) and the total number of downloads (optional)
 
@@ -116,7 +125,10 @@
                         * no - video downloading will be skipped if the video already exists. (default) This is not true if 
                         "better" streams (as per your preferences) become available and the filename changes as a consequence.
     
-    --order         -o new|old|views|updated - order of results - default: new 
+    --order         -o new|old|views - order of results - default: new 
+                        * new                    - newest to oldest
+                        * old                    - oldest to newest
+                        * views                  - most to least number of views
    
     --path          -p string - specify the path to the video download folder. Defaults to the current directory. 
 
@@ -127,11 +139,11 @@
     --repeat        -R number - number of seconds between repeated requests. (Ctrl-C required to end the session)  
                        Default: 0 - does not repeat, exits on completion. 
      
-    --save          -S yes|no|only - save info/results/data options 
-                       * all                   - save ytcog generated info/results and raw yt generated json files
-                       * info                  - save ytcog generated info/results only
-                       * raw                   - save raw yt generated json files only
-                       * none                  - save nothing
+    --save          -S all|info|raw|none - data save options 
+                        * all                   - save ytcog and raw yt generated json files
+                        * info                  - save ytcog generated json files only
+                        * raw                   - save raw yt generated json files only
+                        * none                  - save nothing
                      
     --videoFormat   -V number - specific video stream to download. Default: -1 (use preference algorithm and fallback streams)
     
