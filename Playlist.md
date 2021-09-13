@@ -2,6 +2,8 @@
 
 #### Information Options
 
+    --cookie        -c string - provide a logged-in YouTube cookie string - default: ""
+ 
     --filename      -f string - supply a filename without path or extension - you can use the placeholders in your filename string,  
                        such as:
                         * ${compiler}           - compiler's channel display name
@@ -21,9 +23,12 @@
                         * raw                   - save raw yt generated json files only
                         * none                  - save nothing
 
+    --userAgent     -u string - user agent string - default: one is chosen for you
 
 #### Result Options
 
+    --cookie        -c string - provide a logged-in YouTube cookie string - default: ""
+ 
     --filename      -f string - supply a filename without path or extension - you can use the placeholders in your filename    
                        string, such as:
                         * ${compiler}           - compiler's channel display name
@@ -43,7 +48,9 @@
                         * all                   - save ytcog generated info/results and raw yt generated json files
                         * info                  - save ytcog generated info/results only
                         * raw                   - save raw yt generated json files only
-                        * none                  - save nothing               
+                        * none                  - save nothing              
+ 
+    --userAgent     -u string - user agent string - default: one is chosen for you
 
 #### Download Options
 
@@ -57,7 +64,9 @@
         * mp4                   - prefers mp4 codecs to webm codecs when quality is equal
         * webm                  - prefers webm codecs to mp4 codecs when quality is equal 
         * mkv                   - no preference and can additionally allow mixed formats (vp9 with aac) or (mp4 with opus). 
-    
+
+    --cookie        -c string - provide a logged-in YouTube cookie string - default: ""
+     
     --filename      -f string - supply a filename - you can use the following placeholders in your filename string, 
                        such as:
                         * ${audioCodec}         - aac or opus
@@ -117,11 +126,13 @@
                         * raw                   - save raw yt generated json files only
                         * none                  - save nothing 
 
+    --userAgent     -u string - user agent string - default: one is chosen for you
+
     --videoFormat   -V number - specific video stream to download. Default: -1 (use preference algorithm and fallback streams)
     
     --videoQuality  -v highest|1080p|720p|480p|medium|360p|240p|144p|lowest|none - video quality preference - none for audio only  
                        default 1080p
     
-
+Examples
 
   
