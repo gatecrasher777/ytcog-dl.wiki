@@ -74,8 +74,7 @@
                         * any                   - no preference between mp4 (h264 with aac) or webm (vp9 with opus) (default)
                         * mp4                   - prefers mp4 codecs to webm codecs when quality is equal
                         * webm                  - prefers webm codecs to mp4 codecs when quality is equal 
-                        * mkv                   - no preference and can additionally allow mixed formats (vp9 with aac) or (mp4 with opus). 
-                        * mp3                   - converts audio to mp3.
+                        * mkv                   - no preference and can additionally allow mixed formats (vp9 with aac) or (h264 with opus). 
     
     --cpath         -cp string - path for channel data files - defaults to the current directory
 
