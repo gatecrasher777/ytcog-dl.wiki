@@ -2,6 +2,8 @@
 
 #### Information Options
 
+    --cookie        -c string - provide a logged-in YouTube cookie string - default: ""
+
     --filename      -f string - supply a filename without path or extension - you can use the placeholders in your filename string,  
                        such as:
                         * ${author}             - channel display name
@@ -19,8 +21,12 @@
                         * info                  - save ytcog generated json files only
                         * raw                   - save raw yt generated json files only
                         * none                  - save nothing
+    
+    --userAgent     -u string - user agent string - default: one is chosen for you
 
 #### Result Options
+
+    --cookie        -c string - provide a logged-in YouTube cookie string - default: ""
 
     --filename      -f string - supply a filename without path or extension - you can use the placeholders in your filename    
                        string, such as:
@@ -57,6 +63,8 @@
                         * info                  - save ytcog generated json files only
                         * raw                   - save raw yt generated json files only
                         * none                  - save nothing
+    
+    --userAgent     -u string - user agent string - default: one is chosen for you
                        
 
 #### Download Options
@@ -82,6 +90,8 @@
                         * mp4                   - prefers mp4 codecs to webm codecs when quality is equal
                         * webm                  - prefers webm codecs to mp4 codecs when quality is equal 
                         * mkv                   - no preference and can additionally allow mixed formats (vp9 with aac) or (h264 with opus). 
+
+    --cookie        -c string - provide a logged-in YouTube cookie string - default: ""
     
     --cpath         -cp string - path for channel data files - defaults to the current directory
 
@@ -144,15 +154,12 @@
                         * info                  - save ytcog generated json files only
                         * raw                   - save raw yt generated json files only
                         * none                  - save nothing
+    
+    --userAgent     -u string - user agent string - default: one is chosen for you
                      
     --videoFormat   -V number - specific video stream to download. Default: -1 (use preference algorithm and fallback streams)
     
     --videoQuality  -v highest|1080p|720p|480p|medium|360p|240p|144p|lowest|none - video quality preference - none for audio only  
                        default 1080p
 
-
-
- 
-    
-
-          
+### Examples
