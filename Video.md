@@ -11,7 +11,7 @@
                         * ${id}                 - video or channel id
                         * ${timestamp}          - unix timestamp - seconds since the epoch, published timestamp for video
                         * ${title}              - video title
-                        * ${...}                - you can use any other video info properties
+                        * ${...}                - you can use any other video info or video option properties
                         The default filename is  "${author}_${datetime}_${title}_${id}"
     
     --path          -p "path/to/download/folder" - defaults to the current directory  
@@ -88,3 +88,30 @@
                        default 1080p
     
 ### Examples
+Download using default settings (and overwrite existing files):  
+The first two commands are equivalent. The third command downloads three different videos.
+
+```bash
+>ytcog-dl --download https://www.youtube.com/watch?v=UoHEvzQc0O4 --overwrite yes
+>ytcog-dl UoHEvzQc0O4 -O yes
+>ytcog-dl UoHEvzQc0O4 Sn_qe5zFm0k zo8tXUea9RE -O yes
+```
+
+Download highest quality video without audio: The two commands are equivalent. The third command defines a 
+custom path and filename.
+```bash
+>ytcog-dl --download Sn_qe5zFm0k --videoQuality highest --audioQuality none --mediaBitrate highest
+>ytcog-dl Sn_qe5zFm0k -v highest -a none -M highest
+>ytcog-dl Sn_qe5zFm0k -v highest -a none -M highest -p "./examples" -f "${author}__${title}__hq_video_only"
+```
+
+Output stream summary to console with specific quality/format preferences (in this case a low quality preview):
+The preferred audio and video streams should be appear at the top numbered 0 and 0. The first two commands are
+equivalent. The last command downloads the file using the same preferences but forcing video stream 3 and audio stream 1.
+
+```bash
+>ytcog-dl --streamInfo zo8tXUea9RE --audioQuality lowest --videoQuality 240p --container mkv --mediaBitrate lowest
+>ytcog-dl -s zo8tXUea9RE -a lowest -v 240p -C mkv -M lowest
+>ytcog-dl zo8tXUea9RE -a lowest -v 240p -C mkv -M lowest -V 3 -A 1
+```
+
