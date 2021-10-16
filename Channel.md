@@ -1,10 +1,14 @@
 ## Channel
 
 #### Information Options
+    
+    --save          -S all|info|raw|none - data save options 
+                        * all                   - save ytcog and raw yt generated json files
+                        * info                  - save ytcog generated json files only
+                        * raw                   - save raw yt generated json files only
+                        * none                  - save nothing  
 
-    --cookie        -c string - provide a logged-in YouTube cookie string - default: ""
-
-    --filename      -f string - supply a filename without path or extension - you can use the placeholders in your filename string,  
+    --saveFilename  -sf string - supply a filename without path or extension - you can use the placeholders in your filename string,  
                        such as:
                         * ${author}             - channel display name
                         * ${date}               - YYYYMMDD - current date 
@@ -14,30 +18,9 @@
                         * ${...}                - you can use any other video/channel/search info properties
                        The default filename is "${author}_${id}_${datetime}_channel"
                        
-    --path          -p string - channel data path - defaults to the current directory  
-    
-    --save          -S all|info|raw|none - data save options 
-                        * all                   - save ytcog and raw yt generated json files
-                        * info                  - save ytcog generated json files only
-                        * raw                   - save raw yt generated json files only
-                        * none                  - save nothing
-    
-    --userAgent     -u string - user agent string - default: one is chosen for you
+    --savePath      -sp string - channel data path - defaults to the current directory  
 
 #### Result Options
-
-    --cookie        -c string - provide a logged-in YouTube cookie string - default: ""
-
-    --filename      -f string - supply a filename without path or extension - you can use the placeholders in your filename    
-                       string, such as:
-                        * ${author}             - channel display name
-                        * ${date}               - YYYYMMDD - current date
-                        * ${datetime}           - YYYYMMDD HHMMSS - current date & time
-                        * ${id}                 - channel id
-                        * ${order}              - result order
-                        * ${timestamp}          - unix timestamp - seconds since the epoch, current timestamp
-                        * ${...}                - you can use any other video/channel/search info properties
-                       The default filename is "${author}_${id}_${datetime}_${order}_channel"
 
     --items         -I videos|playlists|channels|search - what items to fetch - default: videos
                         * videos                 - returns videos only
@@ -50,8 +33,6 @@
                         * old                    - oldest to newest
                         * views                  - most to least number of views
 
-    --path          -p string - defaults to the current directory  
-
     --query         -q string - provide a search term - default: "video" (applies only to items:search)
     
     --quantity      -Q number - minimum number of results to fetch (if available) - default: 60 
@@ -63,10 +44,20 @@
                         * info                  - save ytcog generated json files only
                         * raw                   - save raw yt generated json files only
                         * none                  - save nothing
-    
-    --userAgent     -u string - user agent string - default: one is chosen for you
-                       
 
+    --saveFilename  -sf string - supply a filename without path or extension - you can use the placeholders in your filename    
+                       string, such as:
+                        * ${author}             - channel display name
+                        * ${date}               - YYYYMMDD - current date
+                        * ${datetime}           - YYYYMMDD HHMMSS - current date & time
+                        * ${id}                 - channel id
+                        * ${order}              - result order
+                        * ${timestamp}          - unix timestamp - seconds since the epoch, current timestamp
+                        * ${...}                - you can use any other video/channel/search info properties
+                       The default filename is "${author}_${id}_${datetime}_${order}_channel"
+
+    --savePath      -sp string - defaults to the current directory  
+    
 #### Download Options
 
     --audioFormat   -A number - specific audio stream number to download - default: -1 (use preference algorithm and fallback   
