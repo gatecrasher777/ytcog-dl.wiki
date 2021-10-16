@@ -1,26 +1,12 @@
 ## Channel
 
 #### Information Options
-    
-    --save          -S all|info|raw|none - data save options 
-                        * all                   - save ytcog and raw yt generated json files
-                        * info                  - save ytcog generated json files only
-                        * raw                   - save raw yt generated json files only
-                        * none                  - save nothing  
 
-    --saveFilename  -sf string - supply a filename without path or extension - you can use the placeholders in your filename string,  
-                       such as:
-                        * ${author}             - channel display name
-                        * ${date}               - YYYYMMDD - current date 
-                        * ${datetime}           - YYYYMMDD HHMMSS - current date & time 
-                        * ${id}                 - channel id
-                        * ${timestamp}          - unix timestamp - seconds since the epoch, current timestamp
-                        * ${...}                - you can use any other video/channel/search info properties
-                       The default filename is "${author}_${id}_${datetime}_channel"
-                       
-    --savePath      -sp string - channel data path - defaults to the current directory  
+General options only.
 
 #### Result Options
+
+General options and
 
     --items         -I videos|playlists|channels|search - what items to fetch - default: videos
                         * videos                 - returns videos only
@@ -39,66 +25,22 @@
     
     --repeat        -R number - number of seconds between repeated requests. (Ctrl-C required to end the session)
     
-    --save          -S all|info|raw|none - data save options 
-                        * all                   - save ytcog and raw yt generated json files
-                        * info                  - save ytcog generated json files only
-                        * raw                   - save raw yt generated json files only
-                        * none                  - save nothing
-
-    --saveFilename  -sf string - supply a filename without path or extension - you can use the placeholders in your filename    
-                       string, such as:
-                        * ${author}             - channel display name
-                        * ${date}               - YYYYMMDD - current date
-                        * ${datetime}           - YYYYMMDD HHMMSS - current date & time
-                        * ${id}                 - channel id
-                        * ${order}              - result order
-                        * ${timestamp}          - unix timestamp - seconds since the epoch, current timestamp
-                        * ${...}                - you can use any other video/channel/search info properties
-                       The default filename is "${author}_${id}_${datetime}_${order}_channel"
-
-    --savePath      -sp string - defaults to the current directory  
-    
 #### Download Options
+
+General options and
 
     --audioFormat   -A number - specific audio stream number to download - default: -1 (use preference algorithm and fallback   
                        streams)
     
     --audioQuality  -a highest|medium|lowest|none - audio quality preference - none for video only - default: medium
         
-    --cfilename     -cf string - supply filename for channel data - you can use the placeholders in your filename    
-                       string, such as:
-                        * ${author}             - channel display name
-                        * ${date}               - YYYYMMDD - current date
-                        * ${datetime}           - YYYYMMDD HHMMSS - current date & time
-                        * ${id}                 - channel id
-                        * ${order}              - result order
-                        * ${timestamp}          - unix timestamp - seconds since the epoch, current timestamp
-                        * ${...}                - you can use any other video/channel/search info properties
-                       The default filename is "${author}_${id}_${datetime}_${order}_channel"
-
     --container     -C any|mp4|webm|mkv - provide your container preference - default: any
                         * any                   - no preference between mp4 (h264 with aac) or webm (vp9 with opus) (default)
                         * mp4                   - prefers mp4 codecs to webm codecs when quality is equal
                         * webm                  - prefers webm codecs to mp4 codecs when quality is equal 
                         * mkv                   - no preference and can additionally allow mixed formats (vp9 with aac) or (h264 with opus). 
-
-    --cookie        -c string - provide a logged-in YouTube cookie string - default: ""
     
-    --cpath         -cp string - path for channel data files - defaults to the current directory
-
-    --filename      -f string - supply a download filename - you can use the following placeholders in your filename string, 
-                       such as:
-                        * ${audioCodec}         - aac or opus
-                        * ${author}             - channel display name
-                        * ${channel}            - channel id of video
-                        * ${date}               - YYYYMMDD - published date for video
-                        * ${datetime}           - YYYYMMDD HHMMSS - published date & time for video
-                        * ${id}                 - video id        
-                        * ${timestamp}          - unix timestamp - seconds since the epoch, published timestamp for video
-                        * ${title}              - video title
-                        * ${videoCodec}         - h264 or vp9
-                        * ${videoQuality}       - i.e. 1080p, 360p, etc
-                        * ${...}                - you can use any other video/channel/search info properties
+    --filename      -f string - supply a media download filename - you can use video property templates in your string
                        The default filename is "${author}_${datetime}_${title}_${id}_${videoQuality}_${videoCodec}_${audioCodec}"
     
     --items         -I videos|search - what items to fetch - default: videos
@@ -131,7 +73,7 @@
                         * old                    - oldest to newest
                         * views                  - most to least number of views
    
-    --path          -p string - specify the path to the video download folder. Defaults to the current directory. 
+    --path          -p string - specify the path to the media download folder. Defaults to '.' the current directory. 
 
     --query         -q string - provide a search term - default: "video" (applies only to items:search)
 
@@ -139,14 +81,6 @@
     
     --repeat        -R number - number of seconds between repeated requests. (Ctrl-C required to end the session)  
                        Default: 0 - does not repeat, exits on completion. 
-     
-    --save          -S all|info|raw|none - data save options 
-                        * all                   - save ytcog and raw yt generated json files
-                        * info                  - save ytcog generated json files only
-                        * raw                   - save raw yt generated json files only
-                        * none                  - save nothing
-    
-    --userAgent     -u string - user agent string - default: one is chosen for you
                      
     --videoFormat   -V number - specific video stream to download. Default: -1 (use preference algorithm and fallback streams)
     
