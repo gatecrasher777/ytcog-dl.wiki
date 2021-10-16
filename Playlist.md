@@ -3,8 +3,14 @@
 #### Information Options
 
     --cookie        -c string - provide a logged-in YouTube cookie string - default: ""
+
+    --save          -S all|info|raw|none - save info/results/data options 
+                        * all                   - save ytcog generated info/results and raw yt generated json files (default)
+                        * info                  - save ytcog generated info/results only
+                        * raw                   - save raw yt generated json files only
+                        * none                  - save nothing
  
-    --filename      -f string - supply a filename without path or extension - you can use the placeholders in your filename string,  
+    --saveFilename  -sf string - supply a filename without path or extension - you can use the placeholders in your filename string,  
                        such as:
                         * ${compiler}           - compiler's channel display name
                         * ${date}               - YYYYMMDD - current date 
@@ -15,14 +21,8 @@
                         * ${...}                - you can use any other playlist properties
                        The default filename is "${compiler}_${title}_${id}_${datetime}_playlist"
                        
-    --path          -p string - path to your download folder - defaults to the current directory  
+    --savePath      -sp string - path to your download folder - defaults to the current directory
     
-    --save          -S yes|no|only - save info/results/data options 
-                        * all                   - save ytcog generated info/results and raw yt generated json files
-                        * info                  - save ytcog generated info/results only
-                        * raw                   - save raw yt generated json files only
-                        * none                  - save nothing
-
     --userAgent     -u string - user agent string - default: one is chosen for you
 
 #### Result Options
