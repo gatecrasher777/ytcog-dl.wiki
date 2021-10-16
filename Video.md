@@ -100,7 +100,7 @@ The first two commands are equivalent. The third command downloads three differe
 Download highest quality video without audio: The first two commands are equivalent. The third command defines a 
 custom path and filename.
 ```bash
->    save: 'all',
+>ytcog-dl --download Sn_qe5zFm0k --videoQuality highest --audioQuality none --mediaBitrate highest
 >ytcog-dl Sn_qe5zFm0k -v highest -a none -M highest
 >ytcog-dl Sn_qe5zFm0k -v highest -a none -M highest -p "./examples" -f "${author}__${title}__hq_video_only"
 ```
