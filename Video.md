@@ -97,7 +97,7 @@ The first two commands are equivalent. The third command downloads three differe
 >ytcog-dl UoHEvzQc0O4 Sn_qe5zFm0k zo8tXUea9RE -O yes
 ```
 
-Download highest quality video without audio: The two commands are equivalent. The third command defines a 
+Download highest quality video without audio: The first two commands are equivalent. The third command defines a 
 custom path and filename.
 ```bash
 >ytcog-dl --download Sn_qe5zFm0k --videoQuality highest --audioQuality none --mediaBitrate highest
