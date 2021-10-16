@@ -16,10 +16,10 @@
     
     --path          -p "path/to/download/folder" - defaults to the current directory  
     
-    --raw           -R yes|no|only|none - save raw data options 
-                        * yes                   - save raw json files  
-                        * no                    - skip saving raw json files (default), 
-                        * only                  - save only the raw json files (not the video object created by ytcog-dl)
+    --save          -S yes|no|only|none - save raw data options 
+                        * all                   - save ytcog info and YT raw json files (default)
+                        * info                  - save ytcog info files only 
+                        * raw                   - save YT raw json files only
                         * none                  - save nothing
                         
 
@@ -76,11 +76,11 @@
                        [string] is required for a comment metadata, and if specified for any other metadata fields its value  
                        will be used to override the fetched video property. 
                        
-    --overwrite     -O yes|no - whether to download existing files again.
-                        * yes - video will be downloaded again and overwrite the existing file.
+    --overwrite     -O yes|no - whether to download existing files again or not.
+                        * yes - video will be downloaded again and overwrite any existing file.
                         * no - video downloading will be skipped. (default)
     
-    --path          -p string - string should specify the path to the download folder. Defaults to the current directory. 
+    --path          -p string - string should specify the path to the download folder. Defaults to '.' the current directory
     
     --videoFormat   -V number - specific video stream to download. Default: -1 (use preference algorithm and fallback streams)
     
@@ -100,7 +100,7 @@ The first two commands are equivalent. The third command downloads three differe
 Download highest quality video without audio: The first two commands are equivalent. The third command defines a 
 custom path and filename.
 ```bash
->ytcog-dl --download Sn_qe5zFm0k --videoQuality highest --audioQuality none --mediaBitrate highest
+>    save: 'all',
 >ytcog-dl Sn_qe5zFm0k -v highest -a none -M highest
 >ytcog-dl Sn_qe5zFm0k -v highest -a none -M highest -p "./examples" -f "${author}__${title}__hq_video_only"
 ```
