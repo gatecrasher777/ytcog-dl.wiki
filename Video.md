@@ -45,11 +45,13 @@
         * any                   - no preference between mp4 (h264 with aac) or webm (vp9 with opus) (default)
         * mp4                   - prefers mp4 codecs to webm codecs when quality is equal
         * webm                  - prefers webm codecs to mp4 codecs when quality is equal 
-        * mkv                   - no preference and can additionally allow mixed formats (vp9 with aac) or (mp4 with opus). 
+        * mkv                   - no preference and can additionally allow mixed formats (vp9 with aac) or (mp4 with opus)
+        * mp3                   - will force audio only download and will convert aac/opus to .mp3  
+        * flac                  - will force audio only download and will convert aac/opus to lossless .flac  
     
     --filename      -f string - supply a filename - you can use the following placeholders in your filename string, 
                        such as:
-                        * ${audioCodec}         - aac or opus
+                        * ${audioCodec}         - aac, opus, mp3 or flac
                         * ${author}             - channel display name
                         * ${channel}            - channel id of video
                         * ${date}               - YYYYMMDD - published date for video
