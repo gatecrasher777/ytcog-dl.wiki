@@ -2,7 +2,7 @@
 
 #### Result Options
 
-    --cookie        -c string - provide a logged-in YouTube cookie string - default: ""
+[General options](https://github.com/gatecrasher777/ytcog-dl#general-options) and
     
     --features      -F live|4k|hd|subtitles|cc|360|vr180|3d|hdr|location|purchased  
                        you can add one (ie -F live) or more (ie -F live -F hd) features from:
@@ -17,17 +17,6 @@
                         * hdr                   - only include videos with high dynamic range 
                         * location              - only include videos with geolocation tagging
                         * purchased             - only include videos you have purchased
-        
-    --filename      -f string - supply a filename without path or extension  
-                       you can use the placeholders in your filename string, such as:
-                        * ${date}               - YYYYMMDD - current date
-                        * ${datetime}           - YYYYMMDD HHMMSS - current date & time      
-                        * ${order}              - result order
-                        * ${period}             - result period
-                        * ${query}              - search term
-                        * ${timestamp}          - unix timestamp - seconds since the epoch, current timestamp
-                        * ${...}                - you can use any other search info properties
-                        The default filename is "${query}_${datetime}_${order}_${period}_search"
         
     --items         -i any|videos|channels|playlists|movies - what items to search for - default: videos
                         * any                   - results may include videos, channels or playlists
@@ -48,23 +37,16 @@
                         * views       - in order of view count, most to least
                         * rating      - in order of like/dislike rating (1 to 5)
     
-    --path          -p string - defaults to the current directory  
-    
     --period        -P hour|day|week|month|year|any - search result period - default: day
     
     --query         -q string - provide a search term - default: "video"
     
     --quantity      -Q number - if available the number of results will equal or exceed this number - default: 100
     
-    --save          -S yes|no|only - save info/results/data options 
-                        * all                   - save ytcog generated info/results and raw yt generated json files
-                        * info                  - save ytcog generated info/results only
-                        * raw                   - save raw yt generated json files only
-                        * none                  - save nothing
-    
-    --userAgent     -u string - user agent string - default: one is chosen for you
 
 #### Download Options
+
+[General options](https://github.com/gatecrasher777/ytcog-dl#general-options) and
 
     --audioFormat   -A number - specific audio stream number to download - default: -1 (use preference algorithm and fallback   
                        streams)
@@ -78,6 +60,8 @@
                         * webm                  - prefers webm codecs to mp4 codecs when quality is equal 
                         * mkv                   - no preference and can additionally allow mixed formats 
                                                   (vp9 with aac) or (mp4 with opus). 
+                        * mp3                   - force audio only download and convert aac/opus to .mp3
+                        * flac                  - force audio only download and convert aac/opus to lossless .flac
     
     --cookie        -c string - provide a logged-in YouTube cookie string - default: ""
  
@@ -116,13 +100,13 @@
                         * playlists             - results must contain playlists only
                         * channels              - results must contain channels only
                         * movies                - results must contain movies (videos tagged as movies)
-   
+    
     --length        -l any|short|medium|long - length of videos to include in search results 
                         * any                   - videos of any length (default)
                         * short                 - videos less than 4 minutes long
                         * medium                - videos from 4 to 20 minutes long
                         * long                  - videos longer than 20 minutes
-  
+     
     --mediaBitrate  -M highest|lowest - prefered bitrate when quality of two streams is equal - default: highest
     
     --metadata      -m author|title|description|keywords|published|comment|key [string] - video property to embed in downloaded file  
