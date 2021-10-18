@@ -29,32 +29,33 @@
 
 [General options](https://github.com/gatecrasher777/ytcog-dl#general-options) and
 
-    --audioFormat   -A number - specific audio stream number to download - default: -1 (use preference algorithm and fallback   
-                       streams)
+    --audioFormat   -A number - specific audio stream number to download - default: -1 (use preference algorithm 
+                       and fallback streams)
     
     --audioQuality  -a highest|medium|lowest|none - audio quality preference - none for video only - default: medium
         
     --container     -C any|mp4|webm|mkv - provide your container preference - default: any
-                        * any                   - no preference between mp4 (h264 with aac) or webm (vp9 with opus) (default)
-                        * mp4                   - prefers mp4 codecs to webm codecs when quality is equal
-                        * webm                  - prefers webm codecs to mp4 codecs when quality is equal 
-                        * mkv                   - no preference and can additionally allow mixed formats (vp9 with aac) or (h264 with opus).
-                        * mp3                   - force audio only download and convert aac/opus to .mp3
-                        * flac                  - force audio only download and convert aac/opus to lossless .flac
+                        * any             - no preference between mp4 (h264 with aac) or webm (vp9 with opus) (default)
+                        * mp4             - prefers mp4 codecs to webm codecs when quality is equal
+                        * webm            - prefers webm codecs to mp4 codecs when quality is equal 
+                        * mkv             - no preference and can additionally allow mixed formats 
+                                            (vp9 with aac) or (h264 with opus).
+                        * mp3             - force audio only download and convert aac/opus to .mp3
+                        * flac            - force audio only download and convert aac/opus to lossless .flac
     
     --filename      -f string - supply a media download filename - you can use video property templates in your string
                        The default filename is "${author}_${datetime}_${title}_${id}_${videoQuality}_${videoCodec}_${audioCodec}"
     
     --items         -I videos|search - what items to fetch - default: videos
-                        * videos                 - returns videos only
-                        * search                 - returns videos that match the search query
+                        * videos          - returns videos only
+                        * search          - returns videos that match the search query
 
     --limit         -L number [number] - limit concurrent downloads (default 1) and the total number of downloads (optional)
 
     --mediaBitrate  -M highest|lowest - prefered bitrate when quality of two streams is equal - default: highest
     
-    --metadata      -m author|title|description|keywords|published|comment|key [string] - video property to embed in downloaded file  
-                       one or more (i.e. -m author -m title) of  
+    --metadata      -m author|title|description|keywords|published|comment|key [string] - video property to embed in 
+                       downloaded file, one or more (i.e. -m author -m title) of  
                         * author          - reflects as AUTHOR in webm/mkv containers, as artist in mp4 containers
                         * title           - reflects as TITLE in webm/mkv containers, as title in mp4 containers
                         * description     - reflects as DESCRIPTION in webm/mkv containers, as description in mp4 containers
@@ -66,14 +67,14 @@
                        will be used to override the fetched video property. 
                        
     --overwrite     -O yes|no - whether to download existing files again.
-                        * yes - video will be downloaded again and overwrite the existing file.
-                        * no - video downloading will be skipped if the video already exists. (default) This is not true if 
+                        * yes             - video will be downloaded again and overwrite the existing file.
+                        * no              - video downloading will be skipped if the video already exists. (default) This is not true if 
                         "better" streams (as per your preferences) become available and the filename changes as a consequence.
     
     --order         -o new|old|views - order of results - default: new 
-                        * new                    - newest to oldest
-                        * old                    - oldest to newest
-                        * views                  - most to least number of views
+                        * new             - newest to oldest
+                        * old             - oldest to newest
+                        * views           - most to least number of views
    
     --path          -p string - specify the path to the media download folder. Defaults to '.' the current directory. 
 
@@ -89,4 +90,22 @@
     --videoQuality  -v highest|1080p|720p|480p|medium|360p|240p|144p|lowest|none - video quality preference - none for audio only  
                        default 1080p
 
-### Examples
+### Examples 
+
+Getting channel information with default options
+```bash
+>ytdl --info UCG5qGWdu8nIRZqJ_GgDwQ-w
+>ytdl -i UCG5qGWdu8nIRZqJ_GgDwQ-w
+```
+
+Getting 120 most popular video results with specific file and path (save info only)
+```bash
+>ytdl --result UCG5qGWdu8nIRZqJ_GgDwQ-w --items video --quantity 120 --order views -spath "./data" -sfilter "premier_pop" --save info
+>ytdl -r UCG5qGWdu8nIRZqJ_GgDwQ-w -i video -Q 120 -o views -sp "./data" -sf "premier_pop" -S info
+```
+
+Download all videos with best quality published after 15 October 2021, repeat the request every hour (will automatically download new videos on the channel, Ctrl-C to break) Will not overwrite earlier downloads, but will automatically download better quality versions as they become available. Don't save the raw/info data
+```bash
+>ytdl --download UCG5qGWdu8nIRZqJ_GgDwQ-w --items search --query "after:2021-10-15" --videoQuality highest --audioQuality highest --mediaBitrate highest --repeat 3600 --save none
+>ytdl -d UCG5qGWdu8nIRZqJ_GgDwQ-w -i search -query "after:2021-10-15" -v highest -a highest -M highest -R 3600 -S none
+```
