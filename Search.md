@@ -62,8 +62,6 @@
                                                   (vp9 with aac) or (mp4 with opus). 
                         * mp3                   - force audio only download and convert aac/opus to .mp3
                         * flac                  - force audio only download and convert aac/opus to lossless .flac
-    
-    --cookie        -c string - provide a logged-in YouTube cookie string - default: ""
  
     --features      -F live|4k|hd|subtitles|cc|360|vr180|3d|hdr|location|purchased  
                        you can add one (ie -F live) or more (ie -F live -F hd) features from:
@@ -144,21 +142,6 @@
                         * info                  - save ytcog generated info/results only
                         * raw                   - save raw yt generated json files only
                         * none                  - save nothing
-    
-    --sfilename     -sf string - supply search data filename
-                       you can use the placeholders in your filename string, such as:
-                        * ${date}               - YYYYMMDD - current date
-                        * ${datetime}           - YYYYMMDD HHMMSS - current date & time      
-                        * ${order}              - result order
-                        * ${period}             - result period
-                        * ${query}              - search term
-                        * ${timestamp}          - unix timestamp - seconds since the epoch, current timestamp
-                        * ${...}                - you can use any other search info properties
-                        The default filename is "${query}_${datetime}_${order}_${period}_search"
-
-    --spath         -sp string - search data path - defaults to the current directory.  
-    
-    --userAgent     -u string - user agent string - default: one is chosen for you.
             
     --videoFormat   -V number - specific video stream to download. Default: -1 (use preference algorithm and fallback streams)
     
