@@ -2,28 +2,11 @@
 
 #### Information Options
 
-    --filename      -f string - supply a filename without path or extension - you can use the placeholders in your filename string,  
-                       such as:
-                        * ${author}             - channel display name
-                        * ${channel}            - channel id of video
-                        * ${date}               - YYYYMMDD - published date for video
-                        * ${datetime}           - YYYYMMDD HHMMSS - published date & time for video
-                        * ${id}                 - video or channel id
-                        * ${timestamp}          - unix timestamp - seconds since the epoch, published timestamp for video
-                        * ${title}              - video title
-                        * ${...}                - you can use any other video info or video option properties
-                        The default filename is  "${author}_${datetime}_${title}_${id}"
-    
-    --path          -p "path/to/download/folder" - defaults to the current directory  
-    
-    --save          -S yes|no|only|none - save raw data options 
-                        * all                   - save ytcog info and YT raw json files (default)
-                        * info                  - save ytcog info files only 
-                        * raw                   - save YT raw json files only
-                        * none                  - save nothing
-                        
+[General options](https://github.com/gatecrasher777/ytcog-dl#general-options)                       
 
 #### Stream Summary Options
+
+[General options](https://github.com/gatecrasher777/ytcog-dl#general-options) and
 
     --audioQuality  -a highest|medium|lowest|none - audio quality preference - none for video only - default medium
     
@@ -36,18 +19,20 @@
 
 #### Download Options
 
+[General options](https://github.com/gatecrasher777/ytcog-dl#general-options) and
+
     --audioFormat   -A number - specific audio stream number to download - default: -1 (use preference algorithm and fallback   
                        streams)
     
     --audioQuality  -a highest|medium|lowest|none - audio quality preference - none for video only - default: medium
         
     --container     -C any|mp4|webm|mkv - provide your container preference - default: any
-        * any                   - no preference between mp4 (h264 with aac) or webm (vp9 with opus) (default)
-        * mp4                   - prefers mp4 codecs to webm codecs when quality is equal
-        * webm                  - prefers webm codecs to mp4 codecs when quality is equal 
-        * mkv                   - no preference and can additionally allow mixed formats (vp9 with aac) or (mp4 with opus)
-        * mp3                   - will force audio only download and will convert aac/opus to .mp3  
-        * flac                  - will force audio only download and will convert aac/opus to lossless .flac  
+                        * any                   - no preference between mp4 (h264 with aac) or webm (vp9 with opus) (default)
+                        * mp4                   - prefers mp4 codecs to webm codecs when quality is equal
+                        * webm                  - prefers webm codecs to mp4 codecs when quality is equal 
+                        * mkv                   - no preference and can additionally allow mixed formats (vp9 with aac) or (mp4 with opus)
+                        * mp3                   - will force audio only download and will convert aac/opus to .mp3  
+                        * flac                  - will force audio only download and will convert aac/opus to lossless .flac  
     
     --filename      -f string - supply a filename - you can use the following placeholders in your filename string, 
                        such as:
