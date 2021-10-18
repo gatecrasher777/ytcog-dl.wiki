@@ -100,8 +100,8 @@ Getting channel information with default options
 
 Getting 120 most popular video results with specific file and path (save info only)
 ```bash
->ytcog-dl --result UCG5qGWdu8nIRZqJ_GgDwQ-w --items videos --quantity 120 --order views -spath "./data" -sfilter "premier_pop" --save info
->ytcog-dl -r UCG5qGWdu8nIRZqJ_GgDwQ-w -i videos -Q 120 -o views -sp "./data" -sf "premier_pop" -S info
+>ytcog-dl --result UCG5qGWdu8nIRZqJ_GgDwQ-w --items videos --quantity 120 --order views --savePath "./data" --saveFilename "premier_pop" --save info
+>ytcog-dl -r UCG5qGWdu8nIRZqJ_GgDwQ-w -I videos -Q 120 -o views -sp "./data" -sf "premier_pop" -S info
 ```
 
 Download all videos with best quality published after 15 October 2021, repeat the request every hour (will automatically download new videos on the channel, Ctrl-C to break) Will not overwrite earlier downloads, but will automatically download better quality versions as they become available. Don't save the raw/info data
