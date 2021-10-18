@@ -94,18 +94,18 @@
 
 Getting channel information with default options
 ```bash
->ytdl --info UCG5qGWdu8nIRZqJ_GgDwQ-w
->ytdl -i UCG5qGWdu8nIRZqJ_GgDwQ-w
+>ytcog-dl --info UCG5qGWdu8nIRZqJ_GgDwQ-w
+>ytcog-dl -i UCG5qGWdu8nIRZqJ_GgDwQ-w
 ```
 
 Getting 120 most popular video results with specific file and path (save info only)
 ```bash
->ytdl --result UCG5qGWdu8nIRZqJ_GgDwQ-w --items video --quantity 120 --order views -spath "./data" -sfilter "premier_pop" --save info
->ytdl -r UCG5qGWdu8nIRZqJ_GgDwQ-w -i video -Q 120 -o views -sp "./data" -sf "premier_pop" -S info
+>ytcog-dl --result UCG5qGWdu8nIRZqJ_GgDwQ-w --items video --quantity 120 --order views -spath "./data" -sfilter "premier_pop" --save info
+>ytcog-dl -r UCG5qGWdu8nIRZqJ_GgDwQ-w -i video -Q 120 -o views -sp "./data" -sf "premier_pop" -S info
 ```
 
 Download all videos with best quality published after 15 October 2021, repeat the request every hour (will automatically download new videos on the channel, Ctrl-C to break) Will not overwrite earlier downloads, but will automatically download better quality versions as they become available. Don't save the raw/info data
 ```bash
->ytdl --download UCG5qGWdu8nIRZqJ_GgDwQ-w --items search --query "after:2021-10-15" --videoQuality highest --audioQuality highest --mediaBitrate highest --repeat 3600 --save none
->ytdl -d UCG5qGWdu8nIRZqJ_GgDwQ-w -i search -query "after:2021-10-15" -v highest -a highest -M highest -R 3600 -S none
+>ytcog-dl --download UCG5qGWdu8nIRZqJ_GgDwQ-w --items search --query "after:2021-10-15" --videoQuality highest --audioQuality highest --mediaBitrate highest --repeat 3600 --save none
+>ytcog-dl -d UCG5qGWdu8nIRZqJ_GgDwQ-w -i search -query "after:2021-10-15" -v highest -a highest -M highest -R 3600 -S none
 ```
