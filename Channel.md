@@ -2,11 +2,11 @@
 
 #### Information Options
 
-General options only.
+[General options](https://github.com/gatecrasher777/ytcog-dl#general-options) only.
 
 #### Result Options
 
-General options and
+[General options](https://github.com/gatecrasher777/ytcog-dl#general-options) and
 
     --items         -I videos|playlists|channels|search - what items to fetch - default: videos
                         * videos                 - returns videos only
@@ -27,7 +27,7 @@ General options and
     
 #### Download Options
 
-General options and
+[General options](https://github.com/gatecrasher777/ytcog-dl#general-options) and
 
     --audioFormat   -A number - specific audio stream number to download - default: -1 (use preference algorithm and fallback   
                        streams)
@@ -38,7 +38,9 @@ General options and
                         * any                   - no preference between mp4 (h264 with aac) or webm (vp9 with opus) (default)
                         * mp4                   - prefers mp4 codecs to webm codecs when quality is equal
                         * webm                  - prefers webm codecs to mp4 codecs when quality is equal 
-                        * mkv                   - no preference and can additionally allow mixed formats (vp9 with aac) or (h264 with opus). 
+                        * mkv                   - no preference and can additionally allow mixed formats (vp9 with aac) or (h264 with opus).
+                        * mp3                   - force audio only download and convert aac/opus to .mp3
+                        * flac                  - force audio only download and convert aac/opus to lossless .flac
     
     --filename      -f string - supply a media download filename - you can use video property templates in your string
                        The default filename is "${author}_${datetime}_${title}_${id}_${videoQuality}_${videoCodec}_${audioCodec}"
