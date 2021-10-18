@@ -50,7 +50,7 @@
                         * videos          - returns videos only
                         * search          - returns videos that match the search query
 
-    --limit         -L number [number] - limit concurrent downloads (default 1) and the total number of downloads (optional)
+    --limit         -L number [number] - limit concurrent downloads (default 10) and the total number of downloads (optional)
 
     --mediaBitrate  -M highest|lowest - prefered bitrate when quality of two streams is equal - default: highest
     
