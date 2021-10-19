@@ -14,8 +14,8 @@
 
 [General options](https://github.com/gatecrasher777/ytcog-dl#general-options) and
 
-    --audioFormat   -A number - specific audio stream number to download - default: -1 (use preference algorithm and fallback   
-                       streams)
+    --audioFormat   -A number - specific audio stream number to download - default: -1 (use preference algorithm and 
+                       fallback streams)
     
     --audioQuality  -a highest|medium|lowest|none - audio quality preference - none for video only - default: medium
         
@@ -23,17 +23,18 @@
                         * any                   - no preference between mp4 (h264 with aac) or webm (vp9 with opus) (default)
                         * mp4                   - prefers mp4 codecs to webm codecs when quality is equal
                         * webm                  - prefers webm codecs to mp4 codecs when quality is equal 
-                        * mkv                   - no preference and can additionally allow mixed formats (vp9 with aac) or (mp4 with opus). 
+                        * mkv                   - no preference and can additionally allow mixed formats 
+                                                  (vp9 with aac) or (mp4 with opus). 
                         * mp3                   - force audio only download and convert aac/opus to .mp3
                         * flac                  - force audio only download and convert aac/opus to lossless .flac
      
     --filename      -f string - supply a filename - you can use video property templates in your filename string, 
-                       The default filename is "${author}_${datetime}_${title}_${id}_${videoQuality}_${videoCodec}_${audioCodec}"
+                       Default filename: "${author}_${datetime}_${title}_${id}_${videoQuality}_${videoCodec}_${audioCodec}"
     
     --mediaBitrate  -M highest|lowest - prefered bitrate when quality of two streams is equal - default: highest
     
-    --metadata      -m author|title|description|keywords|published|comment|key [string] - video property to embed in downloaded file  
-                       one or more (i.e. -m author -m title) of  
+    --metadata      -m author|title|description|keywords|published|comment|key [string] - video property to embed in downloaded
+                       file one or more (i.e. -m author -m title) of  
                         * author          - reflects as AUTHOR in webm/mkv containers, as artist in mp4 containers
                         * title           - reflects as TITLE in webm/mkv containers, as title in mp4 containers
                         * description     - reflects as DESCRIPTION in webm/mkv containers, as description in mp4 containers
@@ -62,4 +63,20 @@
     
 ### Examples
 
-  
+Get playlist information
+```bash
+>ytcog-dl --info PLQ0ZpN7kem-jUXP2D-g-_cvRXFqS6caaC --savePath "./data"
+>ytcog-dl -i PLQ0ZpN7kem-jUXP2D-g-_cvRXFqS6caaC -sp "./data"
+```
+
+Get playlist results
+```bash
+>ytcog-dl --result PLQ0ZpN7kem-jUXP2D-g-_cvRXFqS6caaC --savePath "./data"
+>ytcog-dl -r PLQ0ZpN7kem-jUXP2D-g-_cvRXFqS6caaC -sp "./data"
+```
+
+Download playlist audio only with highest quality and convert to .mp3 
+```bash
+>ytcog-dl --download PLQ0ZpN7kem-jUXP2D-g-_cvRXFqS6caaC --audioQuality highest --container mp3 --filename "${author} - ${title}"
+>ytcog-dl -d PLQ0ZpN7kem-jUXP2D-g-_cvRXFqS6caaC -a highest -C mp3 -f "${author} - ${title}"
+```
