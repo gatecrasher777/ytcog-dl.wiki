@@ -48,8 +48,8 @@
 
 [General options](https://github.com/gatecrasher777/ytcog-dl#general-options) and
 
-    --audioFormat   -A number - specific audio stream number to download - default: -1 (use preference algorithm and fallback   
-                       streams)
+    --audioFormat   -A number - specific audio stream number to download - default: -1 (use preference algorithm and
+                       fallback streams)
     
     --audioQuality  -a highest|medium|lowest|none - audio quality preference - none for video only - default: medium
         
@@ -90,7 +90,7 @@
                         * ${videoCodec}         - h264 or vp9
                         * ${videoQuality}       - i.e. 1080p, 360p, etc
                         * ${...}                - you can use any other video/channel/search info properties
-                       The default filename is "${author}_${datetime}_${title}_${id}_${videoQuality}_${videoCodec}_${audioCodec}"
+                       Default filename: "${author}_${datetime}_${title}_${id}_${videoQuality}_${videoCodec}_${audioCodec}"
 
     --items         -i any|videos|channels|playlists|movies - what items to search for - default: videos
                         * any                   - results may include videos, channels or playlists
@@ -109,8 +109,8 @@
 
     --mediaBitrate  -M highest|lowest - prefered bitrate when quality of two streams is equal - default: highest
     
-    --metadata      -m author|title|description|keywords|published|comment|key [string] - video property to embed in downloaded file  
-                       one or more (i.e. -m author -m title) of  
+    --metadata      -m author|title|description|keywords|published|comment|key [string] - video property to embed in 
+                       downloaded file - one or more (i.e. -m author -m title) of  
                         * author          - reflects as AUTHOR in webm/mkv containers, as artist in mp4 containers
                         * title           - reflects as TITLE in webm/mkv containers, as title in mp4 containers
                         * description     - reflects as DESCRIPTION in webm/mkv containers, as description in mp4 containers
@@ -141,8 +141,8 @@
             
     --videoFormat   -V number - specific video stream to download. Default: -1 (use preference algorithm and fallback streams)
     
-    --videoQuality  -v highest|1080p|720p|480p|medium|360p|240p|144p|lowest|none - video quality preference - none for audio only  
-                       default 1080p
+    --videoQuality  -v highest|1080p|720p|480p|medium|360p|240p|144p|lowest|none - video quality preference - none for
+                       audio only - default 1080p
     
 ### Examples
 
