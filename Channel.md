@@ -44,7 +44,7 @@
                         * flac            - force audio only download and convert aac/opus to lossless .flac
     
     --filename      -f string - supply a media download filename - you can use video property templates in your string
-                       The default filename is "${author}_${datetime}_${title}_${id}_${videoQuality}_${videoCodec}_${audioCodec}"
+                       Default filename is "${author}_${datetime}_${title}_${id}_${videoQuality}_${videoCodec}_${audioCodec}"
     
     --items         -I videos|search - what items to fetch - default: videos
                         * videos          - returns videos only
@@ -68,8 +68,9 @@
                        
     --overwrite     -O yes|no - whether to download existing files again.
                         * yes             - video will be downloaded again and overwrite the existing file.
-                        * no              - video downloading will be skipped if the video already exists. (default) This is not true if 
-                        "better" streams (as per your preferences) become available and the filename changes as a consequence.
+                        * no              - video downloading will be skipped if the video already exists. (default) This is 
+                                            not true if "better" streams (as per your preferences) become available and the 
+                                            filename changes as a consequence.
     
     --order         -o new|old|views - order of results - default: new 
                         * new             - newest to oldest
@@ -85,10 +86,11 @@
     --repeat        -R number - number of seconds between repeated requests. (Ctrl-C required to end the session)  
                        Default: 0 - does not repeat, exits on completion. 
                      
-    --videoFormat   -V number - specific video stream to download. Default: -1 (use preference algorithm and fallback streams)
+    --videoFormat   -V number - specific video stream to download. Default: -1 (use preference algorithm and fallback
+                       streams)
     
-    --videoQuality  -v highest|1080p|720p|480p|medium|360p|240p|144p|lowest|none - video quality preference - none for audio only  
-                       default 1080p
+    --videoQuality  -v highest|1080p|720p|480p|medium|360p|240p|144p|lowest|none - video quality preference - none for
+                       audio only - default: 1080p
 
 ### Examples 
 
@@ -104,8 +106,8 @@ Getting 120 most popular video results with specific file and path (save info on
 >ytcog-dl -r UCG5qGWdu8nIRZqJ_GgDwQ-w -I videos -Q 120 -o views -sp "./data" -sf "premier_pop" -S info
 ```
 
-Download all videos with best quality published after 15 October 2021, repeat the request every hour (will automatically download new videos on the channel, Ctrl-C to break) Will not overwrite earlier downloads, but will automatically download better quality versions as they become available. Don't save the raw/info data
+Download all videos with best quality published on/after 16 October 2021, repeat the request every hour (will automatically download new videos on the channel, Ctrl-C to break) Will not overwrite earlier downloads, but will automatically download better quality versions as they become available. Don't save the raw/info data
 ```bash
->ytcog-dl --download UCG5qGWdu8nIRZqJ_GgDwQ-w --items search --query "after:2021-10-15" --videoQuality highest --audioQuality highest --repeat 3600 --save none
+>ytcog-dl --download UCG5qGWdu8nIRZqJ_GgDwQ-w --items search --query "after:2021-10-16" --videoQuality highest --audioQuality highest --repeat 3600 --save none
 >ytcog-dl -d UCG5qGWdu8nIRZqJ_GgDwQ-w -I search -q "after:2021-10-15" -v highest -a highest -R 3600 -S none
 ```
