@@ -20,7 +20,7 @@
         
     --items         -i any|videos|channels|playlists|movies - what items to search for - default: videos
                         * any                   - results may include videos, channels or playlists
-                        * videos                - results must contain videos only
+                        * videos                - results must contain videos only (default)
                         * playlists             - results must contain playlists only
                         * channels              - results must contain channels only
                         * movies                - results must contain movies (videos tagged as movies)
@@ -105,6 +105,8 @@
                         * medium                - videos from 4 to 20 minutes long
                         * long                  - videos longer than 20 minutes
      
+    --limit         -L number [number] - limit concurrent downloads (default 10) and the total number of downloads (optional)
+
     --mediaBitrate  -M highest|lowest - prefered bitrate when quality of two streams is equal - default: highest
     
     --metadata      -m author|title|description|keywords|published|comment|key [string] - video property to embed in downloaded file  
@@ -136,12 +138,6 @@
     --query         -q string - provide a search term - default: "video"
     
     --quantity      -Q number - if available the number of results will equal or exceed this number - default: 100
-    
-    --save          -S yes|no|only - save info/results/data options 
-                        * all                   - save ytcog generated info/results and raw yt generated json files
-                        * info                  - save ytcog generated info/results only
-                        * raw                   - save raw yt generated json files only
-                        * none                  - save nothing
             
     --videoFormat   -V number - specific video stream to download. Default: -1 (use preference algorithm and fallback streams)
     
@@ -149,3 +145,14 @@
                        default 1080p
     
 ### Examples
+
+Get the 40 most viewed short "soccer" videos in the past month
+```bash
+>ytcog-dl --result --query "soccer" --quantity 40 --order views --period month --length short
+>ytcog-dl -r -q "soccer" -Q 40 -o views -P month -l short
+```
+Download the top 10 videos of the previous query
+```bash
+>ytcog-dl --download --query "soccer" --quantity 40 --order views --period month --length short --limit 10 10
+>ytcog-dl -d -q "soccer" -Q 40 -o views -P month -l short -L 10 10
+```
