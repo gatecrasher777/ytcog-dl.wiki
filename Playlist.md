@@ -56,11 +56,16 @@
     
     --quantity      -Q number - minimum number of results to fetch (if available) - default: 100 
 
+    --subtitles     -b string - specify subtitle languages to download as .srt files if available. Use comma separated 
+                       language codes, for example 'es,es,ja' for english, spanish and Japanese. See * link below for codes.
+
     --videoFormat   -V number - specific video stream to download. Default: -1 (use preference algorithm and fallback streams)
     
     --videoQuality  -v highest|1080p|720p|480p|medium|360p|240p|144p|lowest|none - video quality preference - none for audio only  
                        default 1080p
     
+* See [language codes](https://github.com/gatecrasher777/ytcog/wiki/Video#language-codes)
+
 ### Examples
 
 Get playlist information
